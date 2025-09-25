@@ -15,35 +15,50 @@ body{
 }
 .grid-container{
   display: grid;
-  grid-template-columns: 340px 340px 330px;
-  grid-template-rows: 60px 230px 100px 60px;
+  grid-template-columns: 240px 300px 330px;
+  grid-template-rows: 60px 100px 100px 30px 100px 60px;
   gap: 0.5em;
    grid-template-areas:
   "box-1 box-1 box-1" 
   "box-2 box-3 box-4"
+   "box-5 box-3 box-4"
+  "box-5 box-3 box-4"
   "box-5 box-6 box-4"
   "box-5 box-6 box-7";
 
 
 }
-/* #navbar{
+#navbar{
   display: flex;
-  justify-content: space-evenly;
+  justify-content: space-between;
+  padding-top: 3px;
+ 
+  padding-left: 20px;
   
 }
 #navlist{
-  display: inline-flex;
+  width: 50%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+#heading{
+  display: flex;
+  align-items: center;
+}
 
-} */
+
  #box-2{
   
- padding-top: 30%;
- padding-left:25px ;
+ padding-top: 3%;
+ padding:10px ;
+ padding-left: 18px;
 text-align:left;
   
  }
  h1{
-  font-size: xx-large;
+  
+  font-size: x-large;
  }
  #b5{
    padding-top: 15%;
